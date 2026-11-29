@@ -69,6 +69,7 @@ Companion guidance to broader Swift and SwiftUI skills, focused on concrete API 
 - Container layoutPriority(_:) space allocation in HStack/VStack, ZStack and multi-view overlay/background sizing, custom LayoutSubview.priority, or containers that ignore priority: [layout-priority.md](references/layout-priority.md)
 - Aligning a sibling with a nested title, custom AlignmentID fallbacks, active guide selection, or projected alignment values: [alignment-guides.md](references/alignment-guides.md)
 - System container margins, ContentMarginGuide, contentMargins(for:), carousel content insets, or UIKit layoutMarginsGuide and iOS 27.1+ zero UIView default margins: [layout-margins.md](references/layout-margins.md)
+- Custom @ViewBuilder containers, ForEach/Group subviews versus sections, SubviewsCollection OS 26 enumerated() availability, ContainerValues boundaries, or Subview proxy environment limits: [custom-containers.md](references/custom-containers.md)
 - Circular glass buttons, buttonBorderShape versus clipping, containerShape, concentric corner minima/uniformity, or invalid RoundedCornerStyle.concentric syntax: [control-shapes.md](references/control-shapes.md)
 - Grouping custom glassEffect views, GlassEffectContainer spacing versus glassEffectUnion, glassEffectID, or choosing glassEffectTransition (.matchedGeometry versus .materialize): [glass-containers.md](references/glass-containers.md)
 - Navigation-bar minimization, safe-area reflow versus stable content, or edge-only restoration and its supported combinations: [toolbar-minimization.md](references/toolbar-minimization.md)
@@ -88,6 +89,7 @@ Companion guidance to broader Swift and SwiftUI skills, focused on concrete API 
 - Masking an elapsed-time overlay to an area/line chart, plot-relative gradients, or cutoff versus nearest-sample semantics: [chart-dimming.md](references/chart-dimming.md)
 - Sunburst parent-child angular alignment, positive-weight partitions, or inner versus outer radius ratios: [sunburst-charts.md](references/sunburst-charts.md)
 - Calendar heatmap weekday projection, real-date identity, missing-day slots, or native versus synthetic chart accessibility: [calendar-charts.md](references/calendar-charts.md)
+- Swift Charts categorical pattern fills for Differentiate Without Color, nonisolated ShapeStyle.resolve(in:), seamless ImagePaint tiles, or dark-base contrast and mark-channel boundaries: [chart-patterns.md](references/chart-patterns.md)
 - Map initial versus bound camera position, center/zoom bounds, or geographic polygon, polyline, and radius overlays: [map-camera-overlays.md](references/map-camera-overlays.md)
 
 ### Previews and Xcode workflows
