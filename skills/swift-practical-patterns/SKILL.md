@@ -3,7 +3,7 @@ name: swift-practical-patterns
 description: "Practical Swift, SwiftUI, Apple-framework, and Xcode guidance for non-obvious API boundaries, OS/SDK version limits, and edge cases across language and concurrency, UI/layout/rendering, system integrations (e.g., SwiftData, widgets, Live Activities, App Intents, Foundation Models), and Xcode workflows. Use alongside broader Swift/SwiftUI skills."
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Swift Practical Patterns
