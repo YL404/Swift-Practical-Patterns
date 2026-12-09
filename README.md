@@ -1,53 +1,55 @@
-# Swift Practical Patterns
+# Swift Engineering
 
-Practical Swift and SwiftUI guidance for AI coding agents, distilled from technical articles and official documentation.
+Unified Swift, SwiftUI, Swift Concurrency, Apple frameworks, and Xcode/Instruments guidance for AI coding agents.
 
-This skill offers focused guidance and works well alongside other community-maintained skills. Updates are published as useful additions, corrections, and SDK changes are reviewed.
+Starting with **v1.0.0**, this repository distributes `swift-engineering`—a consolidated, deduplicated skill synthesized from `Swift Practical Patterns` (v0.5.0) and three MIT-licensed community skills. Its primary target baseline is **iOS 26+ / macOS 26+ / Swift 6+** (including iOS 27 / Xcode 27 / Swift 6.4 deltas).
 
 ## What's included
 
-- App integrations: Assistive Access, App Attest, background refresh, Live Activities, notifications, SwiftData and CloudKit, Core Spotlight, Translation, Foundation Models, App Intents testing, and widgets.
-- Swift language and concurrency: asynchronous cleanup, task outcomes and naming, shared state and Sendable, Observation, string formatting, initialization, optional types, protocol dispatch, macros, and non-View builders.
-- SwiftUI: text and symbols, charts and maps, shaders and assets, navigation, sheets and drag selection, animation, scrolling, layout and alignment, rendering boundaries, AppKit host teardown, controls, and toolbars.
-- Development workflows: preview fixtures, Xcode build timing and compilation caches, and archive and dSYM retention.
+- **Swift language & concurrency**: `async/await`, `@concurrent` entry isolation, `actor`, `@MainActor`, `Sendable`, `Mutex` & `Atomic`, `AsyncSequence` / `AsyncStream`, modern Swift & Foundation idioms, and Swift Testing.
+- **SwiftUI core, state & interaction**: `@State` & `@Observable`, `@Entry` / `@Environment`, modern iOS 26/27 API replacements, `List` / `ForEach` / `ScrollView` / drag & reorder, navigation, sheets, and `@FocusState`.
+- **Layout, platform UI & Liquid Glass**: `containerRelativeFrame`, `onGeometryChange`, safe areas, iPhone Duo / foldable & large-display layouts, Liquid Glass & toolbars, macOS / AppKit interop, and document / native `WebView` apps.
+- **Visuals, text, charts, accessibility & localization**: `@Animatable`, Metal shaders, `AttributedString`, SF Symbols, Swift Charts & MapKit, VoiceOver / Dynamic Type / Assistive Access, String Catalogs, and in-app `Translation`.
+- **Persistence, system integrations & tooling**: SwiftData & CloudKit, Core Data concurrency, Live Activities, `BGAppRefreshTaskRequest`, widgets, Core Spotlight, App Attest, Foundation Models, `OSLog`, previews & Xcode workflows, plus bundled Python scripts (`scripts/record_trace.py` and `scripts/analyze_trace.py`) for recording and analyzing Instruments `.trace` files.
 
-See the [skill's task routing](skills/swift-practical-patterns/SKILL.md#task-routing) for individual references, and [releases](https://github.com/YL404/Swift-Practical-Patterns/releases) for version history.
+See the [skill's topic router](skills/swift-engineering/SKILL.md#topic-router) for individual references, and [releases](https://github.com/YL404/Swift-Practical-Patterns/releases) for version history.
 
 ## Installation
 
 With Node.js 22.20 or later, run this from your app project:
 
 ```sh
-npx skills add https://github.com/YL404/Swift-Practical-Patterns --skill swift-practical-patterns
+npx skills add https://github.com/YL404/Swift-Practical-Patterns --skill swift-engineering
 ```
 
 Choose your coding agent when prompted. Add `--global` to install across projects.
 
-You can also install the `skills/swift-practical-patterns/` folder manually, following your agent's installation instructions. The folder is self-contained and uses the [Agent Skills format](https://agentskills.io/specification).
+You can also install the `skills/swift-engineering/` folder manually, following your agent's installation instructions. The folder is self-contained and uses the [Agent Skills format](https://agentskills.io/specification).
+
+### Upgrading from v0.5.0 (`swift-practical-patterns`)
+
+`swift-practical-patterns` has been merged into `swift-engineering` at `v1.0.0`. If you previously installed `swift-practical-patterns` alongside the standalone community skills listed below, remove those older copies after installing `swift-engineering` to avoid duplicate or conflicting rules in your agent context. Legacy pre-iOS 17 workarounds are no longer maintained unless they prevent a real issue on modern targets.
 
 ## Usage
 
-Ask your agent to use `swift-practical-patterns` for a matching task. For example:
+Ask your agent to use `swift-engineering` for a matching task. For example:
 
-> Use swift-practical-patterns to review this app's background refresh registration and cancellation handling.
+> Use swift-engineering to review this view's `@Observable` ownership, `@MainActor` isolation, and `ForEach` identity.
 
-> Use swift-practical-patterns to investigate duplicate seeded records in this SwiftData and CloudKit app.
+> Use swift-engineering to investigate duplicate seeded records in this SwiftData and CloudKit app.
 
-The skill routes the agent to the relevant reference. Each reference states its platform requirements and validation scope; compilation, local execution, simulator checks, and device behavior are distinguished.
+> Use swift-engineering to record and analyze a SwiftUI Instruments `.trace` file for scroll hitches.
 
-## Recommended companion skills
+The skill applies concise always-on guardrails and routes the agent to only the matching reference(s) under `references/`.
 
-- [SwiftUI Expert Skill](https://github.com/AvdLee/SwiftUI-Agent-Skill)
-- [SwiftUI Pro](https://github.com/twostraws/SwiftUI-Agent-Skill)
-- [Swift Concurrency Agent Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill)
+## Credits and incorporated projects
 
-Choose the skills that fit your workflow. These are optional companions.
+`swift-engineering` incorporates and synthesizes guidance and tooling derived from the following MIT-licensed projects:
 
-## Sources and contributions
-
-Blog sources appear in a short `Sources` section at the end of each reference. Official documentation is linked beside the claims it supports.
-
-Suggestions and corrections are welcome. Include the affected scenario, relevant platform and toolchain versions, supporting sources, and any reproducible evidence. Project content is maintained in English.
+- [Swift Practical Patterns](https://github.com/YL404/Swift-Practical-Patterns) (v0.5.0 and earlier)
+- [SwiftUI Agent Skill](https://github.com/AvdLee/SwiftUI-Agent-Skill) by Antoine van der Lee
+- [Swift Concurrency Agent Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) by Antoine van der Lee
+- [SwiftUI Pro](https://github.com/twostraws/SwiftUI-Agent-Skill) by Paul Hudson
 
 ## License
 
